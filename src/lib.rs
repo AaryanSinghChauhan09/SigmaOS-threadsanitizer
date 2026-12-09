@@ -1,5 +1,9 @@
 //! threadsanitizer — backend-dispatch library.
+//!
+//! Plus a TSan model: WARNING report parser (races, stacks, threads)
+//! and suppressions file parsing/matching.
 #![forbid(unsafe_code)]
+pub mod tsan;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};

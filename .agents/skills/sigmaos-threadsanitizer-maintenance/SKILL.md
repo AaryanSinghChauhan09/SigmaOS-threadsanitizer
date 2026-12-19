@@ -1,6 +1,6 @@
 ---
 name: sigmaos-threadsanitizer-maintenance
-description: Maintain SigmaOS-threadsanitizer (system): ThreadSanitizer
+description: "Maintain SigmaOS-threadsanitizer (system): ThreadSanitizer"
 ---
 
 # SigmaOS-threadsanitizer Maintenance & Parity Skill

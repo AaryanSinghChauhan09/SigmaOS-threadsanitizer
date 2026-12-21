@@ -3,7 +3,7 @@ name = "SigmaOS-threadsanitizer"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "ThreadSanitizer"
+description = "Threadsanitizer — SigmaOS component"
 upstream = []
 
 [contract]

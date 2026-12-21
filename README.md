@@ -1,6 +1,6 @@
 # SigmaOS-threadsanitizer
 
-- **Description:** ThreadSanitizer
+- **Description:** Threadsanitizer — SigmaOS component
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~524 non-empty LOC
 - **Tests:** `tests/` present

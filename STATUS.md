@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** ThreadSanitizer
+- **Description:** threadsanitizer multicall CLI - backend dispatch over system tools
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-threadsanitizer` · Version `0.1.0` · Kind `development` · Category `Development`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

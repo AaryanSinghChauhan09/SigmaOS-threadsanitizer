@@ -3,7 +3,7 @@ name = "SigmaOS-threadsanitizer"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Threadsanitizer — SigmaOS component"
+description = "threadsanitizer multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]

@@ -7,7 +7,7 @@ description = "threadsanitizer multicall CLI - backend dispatch over system tool
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-threadsanitizer"]
 depends_on = []
 
 [maturity]

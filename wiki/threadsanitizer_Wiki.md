@@ -4,7 +4,7 @@ ThreadSanitizer
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-threadsanitizer`
 - **Maturity:** Implemented
 - **Language:** rust
 
